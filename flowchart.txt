@@ -1,0 +1,48 @@
+Dataset Link:
+-----------------
+https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data
+
+Notebook
+=========
+1. Import libraries
+2. load dataset
+	- Data_for_UCI_named
+3. Explore dataset
+4. Preprocessing
+	- label Encoding
+6. Train-Test split
+7. Models
+	- Adaboost
+	- ANN (MLP)
+	- GradientBoost
+	- KNN
+	- LogisticRegression
+	- Naive Bayes
+	- RandomForest
+	- SGDClassifier
+	- SVM
+	- XGBoost
+	- StackingClassifier ((BaggingClassifier with random forest + AdaBoostClassifier + BaggingClassifier with KNN ) with LGBM
+8. Comparing the models with accuracy, precision, recall, f1 score
+9. Comparison Graphs are generated with scores of all models.
+10. Save the best trained model using joblib
+11. XAI used to explain feature dependincy
+
+FrontEnd 
+-------- 
+11. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of Sqlite DB 
+12. For the frontend we used the data for prediction 
+13. User gives input as Feature Values 
+14. The given input is preprocessed for prediction 
+15. Trained model is used for prediction 
+16. Final outcome is displayed through frontend
+
+
+Extension:
+------------
+This project focuses on predicting the stability of decentralized smart grids using machine learning and explainable AI techniques. Among ten ML models tested, the Artificial Neural Network (ANN) achieved the best performance with 99.4% AUC and 96.2% accuracy, precision, recall, and F1-score. SHAP and ICE were used to interpret model decisions, revealing key factors influencing grid stability.
+
+As an extension, we developed a hybrid stacking classifier combining Bagging with Random Forest, AdaBoost, and Bagging with KNN alongside LightGBM, achieving an improved accuracy of 97%. 
+
+Additionally, we integrated Explainable AI techniques, specifically LIME and SHAP, to provide clear insights into feature importance, thereby enhancing model interpretability and supporting more informed and transparent clinical decision-making.
+

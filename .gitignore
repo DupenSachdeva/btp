@@ -1,0 +1,50 @@
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Flask and local environment files
+.env
+.env.*
+instance/
+*.log
+flask-*.out.log
+flask-*.err.log
+flask-server*.log
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/generated exports
+*.mp4
+*.avi
+*.mov
+
+# Optional generated model artifacts.
+# Keep model/model_sc.sav tracked if the app depends on it for direct startup.
+# model/*.sav
+# model/*.pkl
+# model/*.joblib
